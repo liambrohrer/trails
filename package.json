@@ -1,0 +1,12 @@
+{
+  "name": "trailward-recommendations",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI-powered hiking destination recommendations",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.17"
+  }
+}
